@@ -11,12 +11,12 @@ it is done.
 
 # Repository settings (#5)
 
-- [ ] Import the ruleset: Settings → Rules → Rulesets → New ruleset →
+- [x] Import the ruleset: Settings → Rules → Rulesets → New ruleset →
   Import a ruleset → `.github/rulesets/main.json`. Do this after the
-  pull request that adds it is merged, so that `check` has run once.
-- [ ] Dependabot: Settings → Advanced Security → enable *Dependabot
+  pull request that adds it is merged, so that `check` has run once. (phone 2026-12-01, read-only GitHub API: ruleset "protect main" is active on the default branch and requires `check`)
+- [x] Dependabot: Settings → Advanced Security → enable *Dependabot
   version updates* if it is off (the file `.github/dependabot.yml` is
-  there).
+  there). (phone 2026-12-01: on - Dependabot's pull request #10 was merged on 2026-11-30)
 
 # Legal notice and privacy notice (#2)
 
