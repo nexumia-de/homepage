@@ -1,8 +1,9 @@
 # nexumia.de
 
 The homepage at <https://nexumia.de/>: one static page that points to
-the Nexumia couch games at <https://games.nexumia.de/> and to the apps
-for Linux phones at <https://flatpak.nexumia.de/>.
+the Nexumia couch games at <https://games.nexumia.de/>, the apps for
+Linux phones at <https://flatpak.nexumia.de/>, the household apps at
+<https://domus.nexumia.de/> and the plugins for Super Productivity.
 
 The legal notice and the privacy notice are `site/imprint.html` and
 `site/privacy.html`; the privacy notice must stay true to what the site
@@ -13,7 +14,8 @@ the fonts (Figtree, Bricolage Grotesque) are served from `site/assets/fonts/`.
 Colours, type and the couch mark follow the Nexumia visual system in
 LocalGameGalaxy's `DESIGN.md`; the logo and game-area icons are copied
 from its `design/brand/`. The app icons are copied from each app's
-repository (`data/icons/`); Nuntius still uses Fractal's icon, so the
+repository (`data/icons/`, for the household apps and QuestArc the web
+app's icon); Git Sync has no icon yet; Nuntius still uses Fractal's icon, so the
 page shows its own neutral chat icon (`site/assets/nuntius.svg`).
 
 ## Layout
