@@ -290,10 +290,25 @@ a:focus-visible, .button:focus-visible {
 .app .facts { margin-bottom: 12px; font-size: 0.95rem; }
 .text-link { display: inline-block; padding-block: 10px; font-weight: 600; }
 .note { margin-top: 12px; font-size: 0.875rem; color: var(--text-secondary); }
+.text-link + .text-link { margin-left: 16px; }
+.badge {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 4px;
+  padding: 2px 8px;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  font-family: var(--font-text);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+.section > .wrap > .button { margin-top: 32px; }
 
 @media (min-width: 600px) {
   .app { grid-template-columns: auto 1fr; gap: 20px; padding: 24px; }
   .app-icon { width: 64px; height: 64px; }
+  .app.no-icon { grid-template-columns: 1fr; }
 }
 
 @media (min-width: 900px) {

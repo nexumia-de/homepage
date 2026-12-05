@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nexumia – free apps for game nights and Linux phones</title>
-  <meta name="description" content="Nexumia makes free apps: couch games that turn a TV and a few phones into a game table, and native apps for Linux phones running Phosh: rain radar, day planner, Jellyfin and Navidrome players, Matrix chat and watch health data.">
+  <meta name="description" content="Nexumia makes free apps: couch games that turn a TV and a few phones into a game table, native apps for Linux phones running Phosh (rain radar, day planner, travel log, Jellyfin and Navidrome players, Matrix chat, watch health data), household apps for cooking, drinks and shopping, and plugins for Super Productivity.">
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#17141C" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#FAF6F0" media="(prefers-color-scheme: light)">
@@ -28,6 +28,8 @@
       <nav aria-label="Main">
         <a href="#games">Games</a>
         <a href="#phone-apps">Phone apps</a>
+        <a href="#household">Household</a>
+        <a href="#plugins">Plugins</a>
       </nav>
     </div>
   </header>
@@ -38,8 +40,10 @@
       <p class="lead">
         Nexumia is a small, independent project. It makes party games that
         turn a TV and a few phones into a game table, and native apps for
-        phones that run Linux: rain radar, day planner, video, music, chat
-        and your watch’s health data. No accounts, no ads, no tracking.
+        phones that run Linux: rain radar, day planner, travel log, video,
+        music, chat and your watch’s health data. Household apps help with
+        cooking, drinks and the shopping list. No accounts, no ads, no
+        tracking.
       </p>
       <div class="actions">
         <a class="button primary" href="https://games.nexumia.de/">Play the games</a>
@@ -127,7 +131,7 @@
               <ul class="facts">
               <li>Today’s list, projects, tags and subtasks.</li>
               <li>Repeating tasks, the same way as in Super Productivity.</li>
-              <li>Habit journeys from <a href="https://github.com/nexumia-de/questarc">QuestArc</a>: small steps that grow, calm or with a game layer.</li>
+              <li>Habit journeys from <a href="https://github.com/nexumia-de/quest-arc">QuestArc</a>: small steps that grow, calm or with a game layer.</li>
               <li>Works offline, with no account.</li>
               </ul>
               <a class="text-link" href="https://github.com/nexumia-de/pensum">Source code<span class="visually-hidden"> of Day Planner</span></a>
@@ -179,6 +183,22 @@
             </div>
           </li>
           <li class="card app">
+            <img class="app-icon" src="assets/vestigia.svg" alt="" width="64" height="64">
+            <div class="app-body">
+              <h3>Travel Log</h3>
+              <p class="app-summary">Location history and tracking for Dawarich</p>
+              <p>Records your phone’s position and uploads it to your own Dawarich server, and shows where you have been on a map: tracks, visits and statistics.</p>
+              <ul class="facts">
+              <li>Tracking goes on with the window closed and the phone asleep.</li>
+              <li>A day, week or month on the map, with distance, time moving and visits.</li>
+              <li>Statistics per year and month, countries and cities; GPX export.</li>
+              <li>Also sends to any Overland or OwnTracks server.</li>
+              </ul>
+              <a class="text-link" href="https://github.com/nexumia-de/vestigia">Source code<span class="visually-hidden"> of Travel Log</span></a>
+              <p class="note">Not affiliated with Dawarich. Your location goes only to the server you set. Map data © OpenStreetMap contributors.</p>
+            </div>
+          </li>
+          <li class="card app">
             <img class="app-icon" src="assets/pulsus.svg" alt="" width="64" height="64">
             <div class="app-body">
               <h3>Watch Health</h3>
@@ -208,6 +228,35 @@
               <p class="note">Not affiliated with the Deutscher Wetterdienst. Map data © OpenStreetMap contributors.</p>
             </div>
           </li>
+          <li class="card app">
+            <img class="app-icon" src="assets/mirage.svg" alt="" width="64" height="64">
+            <div class="app-body">
+              <h3>Location Simulator <span class="badge">Nightly</span></h3>
+              <p class="app-summary">Simulate a position or a track for testing location apps</p>
+              <p>Gives the apps on your phone a position you choose: a fixed place picked on a map, or a GPX track played back at the speed you set, to test maps and navigation without going outside.</p>
+              <ul class="facts">
+              <li>GPX import, routes drawn on the map, playback at a set speed or in real time.</li>
+              <li>Noise and signal loss, and control from the command line.</li>
+              <li>Needs a one-time setup on the phone, which the app shows.</li>
+              </ul>
+              <a class="text-link" href="https://github.com/nexumia-de/mirage">Source code<span class="visually-hidden"> of Location Simulator</span></a>
+              <p class="note">Only as a nightly build so far. Map data © OpenStreetMap contributors.</p>
+            </div>
+          </li>
+          <li class="card app">
+            <img class="app-icon" src="assets/taberna.svg" alt="" width="64" height="64">
+            <div class="app-body">
+              <h3>Good Places <span class="badge">In planning</span></h3>
+              <p class="app-summary">Find well-rated restaurants and shops on a map</p>
+              <p>Restaurants, cafés and shops on an OpenStreetMap map, filtered by minimum rating and number of ratings, and sorted by a corrected score, so five 5-star ratings don’t beat two thousand 4.6-star ones.</p>
+              <ul class="facts">
+              <li>Ratings from a rating service’s official interface, with your own key.</li>
+              <li>No account and no tracking.</li>
+              </ul>
+              <a class="text-link" href="https://github.com/nexumia-de/taberna">Source code<span class="visually-hidden"> of Good Places</span></a>
+              <p class="note">Being planned; nothing to use yet. Map data © OpenStreetMap contributors.</p>
+            </div>
+          </li>
         </ul>
 
         <div class="install">
@@ -223,6 +272,111 @@
       </div>
     </section>
 
+    <section id="household" class="section" aria-labelledby="household-title">
+      <div class="wrap">
+        <p class="kicker">domus.nexumia.de</p>
+        <h2 id="household-title">Household apps</h2>
+        <p class="intro">
+          Apps for the kitchen and the shopping list. Each one is a web app
+          that works offline and can be installed from the browser, and a
+          native app for Linux phones from the same app repository as above.
+          A household can share its data through a private GitHub
+          repository or a WebDAV folder of its own: no server of ours, no
+          account.
+        </p>
+
+        <ul class="apps" aria-label="Household apps">
+          <li class="card app">
+            <img class="app-icon" src="assets/culina.svg" alt="" width="64" height="64">
+            <div class="app-body">
+              <h3>Cook’s Workbench</h3>
+              <p class="app-summary">Classic dishes step by step, and what you can cook</p>
+              <p>Pick a dish, set the portions and cook along one step at a time, with times, temperatures and a short note on a technique where it helps.</p>
+              <ul class="facts">
+              <li>“Only with what I have” lists the dishes your stock covers.</li>
+              <li>Dishes put together from parts, such as tacos, ramen, pizza or risotto, with a choice of filling.</li>
+              <li>Every dish names its source.</li>
+              </ul>
+              <a class="text-link" href="https://domus.nexumia.de/culina/">Open the web app<span class="visually-hidden"> Cook’s Workbench</span></a>
+              <a class="text-link" href="https://github.com/nexumia-de/domus/tree/main/apps/culina">Source code<span class="visually-hidden"> of Cook’s Workbench</span></a>
+            </div>
+          </li>
+          <li class="card app">
+            <img class="app-icon" src="assets/mixtura.svg" alt="" width="64" height="64">
+            <div class="app-body">
+              <h3>Drink Builder</h3>
+              <p class="app-summary">A workbench for mixed drinks</p>
+              <p>Mark the bottles you have, and the app lists the drinks you can make, the ones that need a substitute and the ones missing a single ingredient, with and without alcohol.</p>
+              <ul class="facts">
+              <li>Every drink’s balance as numbers: alcohol after dilution, sugar and acid.</li>
+              <li>Your own specs, with their versions.</li>
+              </ul>
+              <a class="text-link" href="https://domus.nexumia.de/mixtura/">Open the web app<span class="visually-hidden"> Drink Builder</span></a>
+              <a class="text-link" href="https://github.com/nexumia-de/domus/tree/main/apps/mixtura">Source code<span class="visually-hidden"> of Drink Builder</span></a>
+            </div>
+          </li>
+          <li class="card app">
+            <img class="app-icon" src="assets/emptio.svg" alt="" width="64" height="64">
+            <div class="app-body">
+              <h3>Shopping List</h3>
+              <p class="app-summary">The household’s shopping list</p>
+              <p>Every item has a priority (now, soon, sometime) and a category, so the list is easy to scan in the shop.</p>
+              <ul class="facts">
+              <li>Takes what Cook’s Workbench and Drink Builder say is missing.</li>
+              <li>Shared by the whole household.</li>
+              </ul>
+              <a class="text-link" href="https://domus.nexumia.de/emptio/">Open the web app<span class="visually-hidden"> Shopping List</span></a>
+              <a class="text-link" href="https://github.com/nexumia-de/domus/tree/main/apps/emptio">Source code<span class="visually-hidden"> of Shopping List</span></a>
+            </div>
+          </li>
+        </ul>
+        <a class="button primary" href="https://domus.nexumia.de/">Open the household apps</a>
+      </div>
+    </section>
+
+    <section id="plugins" class="section" aria-labelledby="plugins-title">
+      <div class="wrap">
+        <p class="kicker">Super Productivity</p>
+        <h2 id="plugins-title">Plugins for Super Productivity</h2>
+        <p class="intro">
+          Plugins for the desktop app
+          <a href="https://super-productivity.com/">Super Productivity</a>,
+          which shares its data with Day Planner on the phone. Install them
+          from the release ZIP under Settings → Plugins.
+        </p>
+
+        <ul class="apps" aria-label="Plugins">
+          <li class="card app">
+            <img class="app-icon" src="assets/questarc.svg" alt="" width="64" height="64">
+            <div class="app-body">
+              <h3>QuestArc</h3>
+              <p class="app-summary">Habits as journeys</p>
+              <p>Turns the habits you build into a journey of small steps, tied to moments that already exist in your day. Every journey builds something that grows with you. Calm, without points or levels.</p>
+              <ul class="facts">
+              <li>Stations are normal recurring tasks; you tick them off as usual.</li>
+              <li>Missed days are grey, never red; a hard week offers a smaller step.</li>
+              <li>Six journeys to start with.</li>
+              </ul>
+              <a class="text-link" href="https://github.com/nexumia-de/quest-arc">Source code and download<span class="visually-hidden"> of QuestArc</span></a>
+            </div>
+          </li>
+          <li class="card app no-icon">
+            <div class="app-body">
+              <h3>Git Sync</h3>
+              <p class="app-summary">Keep Super Productivity’s sync folder in a Git repository</p>
+              <p>Syncs Super Productivity through a private GitHub repository, so Day Planner on a Linux phone reads and changes the same data, without a WebDAV server.</p>
+              <ul class="facts">
+              <li>No <code>git</code> and no SSH keys: it talks to GitHub’s API with a token.</li>
+              <li>A setup page walks through repository, token and folder.</li>
+              </ul>
+              <a class="text-link" href="https://github.com/nexumia-de/tabularium">Source code and download<span class="visually-hidden"> of Git Sync</span></a>
+            </div>
+          </li>
+        </ul>
+        <p class="note">Not affiliated with the Super Productivity project.</p>
+      </div>
+    </section>
+
   </main>
 
   <footer class="site-footer">
@@ -231,6 +385,7 @@
       <nav aria-label="Footer">
         <a href="https://games.nexumia.de/">Games</a>
         <a href="https://flatpak.nexumia.de/">Phone apps</a>
+        <a href="https://domus.nexumia.de/">Household</a>
         <a href="https://github.com/nexumia-de">GitHub</a>
         <a href="imprint.html">Imprint</a>
         <a href="privacy.html">Privacy</a>

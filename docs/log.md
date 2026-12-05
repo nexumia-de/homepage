@@ -1,5 +1,8 @@
 # Directory Update Log
 
+## 2026-12-05
+* **Update**: the page shows every product repository of nexumia-de: Travel Log (vestigia), Location Simulator (mirage, nightly only) and Good Places (taberna, in planning) among the phone apps; a section for the household apps of domus (Cook's Workbench, Drink Builder, Shopping List, domus.nexumia.de); a section for the Super Productivity plugins QuestArc and Git Sync (tabularium). The QuestArc link points to `quest-arc`. Not shown: toolkit, Flatpak repository, aports and forks (phosh-toolkit, phosh-apps, aports, android_translation_layer, art_standalone, bionic_translation, super-productivity).
+
 ## 2026-12-01
 * **Update**: [Owner checks](owner-checks.md): checked through the read-only GitHub API by an agent on the owner's phone: the ruleset requiring `check` is imported and active, and Dependabot version updates are on (#10). The legal, Cloudflare and trademark items stay with the owner.
 
