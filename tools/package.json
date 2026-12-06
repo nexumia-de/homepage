@@ -10,8 +10,8 @@
     "check": "npm run html && npm run links"
   },
   "devDependencies": {
-    "html-validate": "11.22.1",
+    "html-validate": "11.25.0",
     "linkinator": "8.1.0",
-    "wrangler": "4.168.0"
+    "wrangler": "4.170.0"
   }
 }
